@@ -923,3 +923,19 @@ Viewpoints 将注意力拆为 tempo、duration、kinesthetic response、repetiti
 状态：`content_reviewed`；最近核查：2026-11-27。
 
 2023-06-11 的院校课程报道在“非连续的表演”部分说明非顺序拍摄时演员应了解前戏，维持情感连续，注意镜头间及服装道具衔接。支持 MOT-045 的表演接续原则，不提供本库杯子示例、分段提示词或生成效果证据。
+
+## SRC-116 · Mark Stolzenberg / The New York Acting School for Film and Television — The Moment Before: Acting Begins with Preparation
+
+[阅读原文](https://www.actingclassforfilm.com/the-moment-before-acting-beings-with-preparation)
+
+状态：`content_reviewed`；最近核查：2026-12-04。
+
+学校网站的教师本人文章说明开拍前一刻包含事件、互动、身体条件等，演员在 action 口令前就应进入场景。支持 MOT-046 的开场已有行动与状态原则；本库准备项、信封例句及影像应用为编辑推导，不构成视频模型效果测试。
+
+## SRC-117 · 郑榕口述、徐健采访整理 / 文艺报·中国作家网 — 郑榕：尊重语言的生活规律 掌握台词的表现技巧
+
+[阅读原文](https://www.chinawriter.com.cn/n1/2022/1226/c404005-32593670.html)
+
+状态：`content_reviewed`；最近核查：2026-12-04。
+
+2022-12-26 刊发的演员第一手口述采访，在“语言具有行动性，它服从于最高任务”部分讲述明确上场任务后人物态度和读词发生变化。支持 MOT-046 的入场任务依据；不提供信封动作例句、镜头写法或本库单条生成测试。

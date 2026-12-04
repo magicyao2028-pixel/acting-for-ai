@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "0.2.8",
+  "version": "0.2.9",
   "entries": [
     {
       "id": "EMO-001",
@@ -1014,6 +1014,19 @@
       ],
       "json_path": "cards/MOT-045.json",
       "markdown_path": "docs/cards/MOT-045.md"
+    },
+    {
+      "id": "MOT-046",
+      "title": "入画即带着前一刻的行动",
+      "category": "motion",
+      "tags": [
+        "入画前一刻",
+        "开场状态",
+        "moment before",
+        "entrance"
+      ],
+      "json_path": "cards/MOT-046.json",
+      "markdown_path": "docs/cards/MOT-046.md"
     },
     {
       "id": "REL-001",

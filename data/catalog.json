@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "0.2.8",
+  "version": "0.2.9",
   "validation": {
     "status": "author_verified_in_practice",
     "statement": "作者已在实际创作中验证并持续使用这套表演可视化资料。完整视频案例暂不公开；当前不声称逐条、全模型或量化对照验证。",
@@ -2834,6 +2834,38 @@
         "per_entry_record": "source_reviewed_no_generation_test"
       },
       "updated": "2026-11-27"
+    },
+    {
+      "id": "MOT-046",
+      "title": "入画即带着前一刻的行动",
+      "category": "motion",
+      "tags": [
+        "入画前一刻",
+        "开场状态",
+        "moment before",
+        "entrance"
+      ],
+      "channels": {},
+      "prompt": "中景：她刚从楼梯快步赶到办公室，推门入画时呼吸尚未平复，右手仍护着胸前的信封；她跨过门槛便看向桌后的人，走到桌边才停下，把信封递过去，吸一口气后说“请先看这个”。",
+      "guidance": "开场先确定人物刚经历什么、还在做什么、进来要完成什么，再选择画面能看见的身体或物件状态承接；不必把画外经过另拍一遍。",
+      "reference_text": "本条处理一个场景首次看见人物时的行动起点：镜头开始记录时，人物的生活和任务已经在进行。先从剧本或已确认的情境中确定前一刻，再选择它在当下仍有影响的部分，不为每次入画添加无关身世或一套固定紧张动作。\n\n下列组织与例句由编辑将演员的入场准备转写为影像创作参考：\n\n| 准备项 | 落到首个可见时刻 |\n|---|---|\n| 刚发生的事 | 只保留仍在持续的后果，例如快走后的呼吸、尚未松开的手或未收好的物件 |\n| 已进行的行动 | 写清人物入画时正在携带、寻找或处理什么，接着推进该行动 |\n| 当前任务 | 明确人物进来要找谁、交付什么或改变什么，使视线、路径和开口对象有依据 |\n\n开场不一定急促或带强烈情绪；等待、放松或有准备的从容同样可以有明确来由。人物尚未得知后续消息时，不提前表演知道消息后的反应。只选当前镜头需要的线索，具体幅度按景别与情境确定。\n\n与 MOT-045 的分工：MOT-045 核对已展示的前后镜头在切点怎样接上；本条确定首次可见之前的事件和任务怎样影响人物入画当下。",
+      "source_ids": [
+        "SRC-116",
+        "SRC-117"
+      ],
+      "source_note": "SRC-116 的教师本人文章说明开拍前一刻包括事件、互动和身体条件，演员应在 action 口令前已进入场景；SRC-117 的郑榕口述以明确上场任务后人物态度和读词改变为例。准备项的组织、信封例句、镜头与台词写法均为编辑推导，来源没有测试本库提示词或视频模型效果。",
+      "provenance": {
+        "origin": "public maintenance review",
+        "source_version": "0.2.9",
+        "source_module": "weekly public source review",
+        "source_heading": "入画即带着前一刻的行动"
+      },
+      "validation": {
+        "scope": "editorial_reference",
+        "status": "editorial_reference",
+        "per_entry_record": "source_reviewed_no_generation_test"
+      },
+      "updated": "2026-12-04"
     },
     {
       "id": "REL-001",
