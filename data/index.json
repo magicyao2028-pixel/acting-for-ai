@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "0.2.9",
+  "version": "0.2.10",
   "entries": [
     {
       "id": "EMO-001",
@@ -1027,6 +1027,20 @@
       ],
       "json_path": "cards/MOT-046.json",
       "markdown_path": "docs/cards/MOT-046.md"
+    },
+    {
+      "id": "MOT-047",
+      "title": "画外对手的视线落点",
+      "category": "motion",
+      "tags": [
+        "画外对手",
+        "画外视线",
+        "单人近景",
+        "无对象交流",
+        "off-screen eyeline"
+      ],
+      "json_path": "cards/MOT-047.json",
+      "markdown_path": "docs/cards/MOT-047.md"
     },
     {
       "id": "REL-001",

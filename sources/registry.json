@@ -916,8 +916,8 @@
     "title": "江西服装学院时尚传媒学院 — 21级表演专业线上课程展《影视镜头表演》",
     "url": "https://www.jift.edu.cn/info/1037/7832.htm",
     "review_status": "content_reviewed",
-    "last_checked": "2026-11-27",
-    "scope": "2023-06-11 的院校课程报道在“非连续的表演”部分说明非顺序拍摄时演员应了解前戏，维持情感连续，注意镜头间及服装道具衔接。支持 MOT-045 的表演接续原则，不提供本库杯子示例、分段提示词或生成效果证据。"
+    "last_checked": "2026-12-11",
+    "scope": "2023-06-11 的院校课程报道在“非连续的表演”部分说明非顺序拍摄时演员应了解前戏，维持情感连续，注意镜头间及服装道具衔接。支持 MOT-045 的表演接续原则，不提供本库杯子示例、分段提示词或生成效果证据。“无对象交流”部分说明有些镜头需要演员在无对手配合下完成交流，作为 MOT-047 的镜头表演背景。"
   },
   {
     "id": "SRC-116",
@@ -934,5 +934,13 @@
     "review_status": "content_reviewed",
     "last_checked": "2026-12-04",
     "scope": "2022-12-26 刊发的演员第一手口述采访，在“语言具有行动性，它服从于最高任务”部分讲述明确上场任务后人物态度和读词发生变化。支持 MOT-046 的入场任务依据；不提供信封动作例句、镜头写法或本库单条生成测试。"
+  },
+  {
+    "id": "SRC-118",
+    "title": "Michael Bean / Biz Studio — Confidence on Camera, 4th ed., p. 11: Eyeline",
+    "url": "https://www.bizstudio.ca/wp-content/uploads/BizStudio-Confidence-On-Camera-Michael-Bean.pdf#page=11",
+    "review_status": "content_reviewed",
+    "last_checked": "2026-12-11",
+    "scope": "教师本人编写的镜头表演手册第 11 页建议试镜前选定明确的视线目标，并用房间中的实际物件代替交流对象。支持 MOT-047 为画外对手设置具体落点的原则。文中的试镜机位建议适用于该教学情境，本库的方位与高度写法、转向时机和示例由编辑推导。"
   }
 ]

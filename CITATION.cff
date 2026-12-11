@@ -5,8 +5,8 @@ type: dataset
 authors:
   - name: "magicyao2028-pixel"
     website: "https://github.com/magicyao2028-pixel"
-version: 0.2.9
-date-released: 2026-12-04
+version: 0.2.10
+date-released: 2026-12-11
 url: "https://github.com/magicyao2028-pixel/acting-for-ai"
 license: CC-BY-4.0
 keywords:
